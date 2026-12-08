@@ -1,0 +1,6 @@
+== EVIDENCIA alumno=E030 hora=2026-12-08T10:12:05Z origen=t8/INC-806_verificar
+== EVIDENCIA contenedor=a01c5e2cc214 dbid=1509902213 arranque=2026-12-08T10:02:25 scn=9062924
+== INC-806 · verificar · alumno E030 · semilla 30
+OK    Incidente INC-806 roto para E030 (semilla 30) el 2026-12-08 10:03 · cuenta 430
+   Tres ingresos de 100 sobre 1000 en la cuenta 430: saldo 1300 (debe ser 1300)
+OK    saldo de la cuenta 430 tras tres ingresos simultáneos de 100 (1300)

@@ -1,0 +1,5 @@
+== EVIDENCIA alumno=E030 hora=2026-12-08T10:03:38Z origen=t8/INC-806_romper
+== EVIDENCIA contenedor=a01c5e2cc214 dbid=1509902213 arranque=2026-12-08T10:02:25 scn=9062113
+== INC-806 · romper · alumno E030 · semilla 30
+Tres ingresos de 100 sobre 1000 en la cuenta 430: saldo 1100 (debe ser 1300)
+Roto: el procedimiento U8.INGRESAR está en producción y la cuenta 430 no cuadra.
